@@ -1,0 +1,5 @@
+.mediguard.key
+data/
+__pycache__/
+mediguard/__pycache__/
+*.enc
